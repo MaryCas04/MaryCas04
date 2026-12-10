@@ -1,4 +1,5 @@
 ## HALLO EVERYNYAN
+<div class="tenor-gif-embed" data-postid="20065462" data-share-method="host" data-aspect-ratio="1.33333" data-width="100%"><a href="https://tenor.com/view/azumanga-daioh-hello-everyone-gif-20065462">Azumanga Daioh Hello Everyone GIF</a>from <a href="https://tenor.com/search/azumanga+daioh-gifs">Azumanga Daioh GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
 
 <!--
 **MaryCas04/MaryCas04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -11,7 +12,6 @@ Here are some ideas to get you started:
 - 🤔 I’m looking for help with ...
 - 💬 Ask me about ...
 - 📫 How to reach me: ...
-- 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
 ### About me ###
@@ -24,13 +24,13 @@ Here are some ideas to get you started:
    <!--
    <li>Where to contact me:
       <p>
-        <a href=""/>
+        <a href="" alt="discord"/>
       </p>
    </li>
    -->
  </ul>
 </p>
-### 🔧 Technologies I'm able to work on 🔧
+### 🔧 Technologies I'm able to work on 🔧 ###
 
 <p align="left">
   <img src="https://img.shields.io/badge/HTML5-e34c26?style=for-the-badge&logo=html5&logoColor=white" />
