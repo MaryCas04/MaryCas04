@@ -1,4 +1,4 @@
-## Hi there 👋
+## HALLO EVERYNYAN
 
 <!--
 **MaryCas04/MaryCas04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,6 +14,22 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+### About me ###
+<p>
+ <ul>
+   <li list-style-type=none>📍Valencia, Spain</li>
+   <li list-style-type=none>Pronouns: she/he/they</li>
+   <li list-style-type=none>Date of birth: 02-02-2004</li>
+   <li list-style-type=none>Languages: 🇪🇸 🇬🇧 </li>
+   <!--
+   <li>Where to contact me:
+      <p>
+        <a href=""/>
+      </p>
+   </li>
+   -->
+ </ul>
+</p>
 ### 🔧 Technologies I'm able to work on 🔧
 
 <p align="left">
