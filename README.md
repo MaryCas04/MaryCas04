@@ -1,5 +1,5 @@
 ## HALLO EVERYNYAN
-<img src="https://tenor.com/view/azumanga-daioh-hello-everyone-gif-20065462">
+![HALLO EVERYNYAN]([(https://github.com/MaryCas04/MaryCas04/blob/main/hello_everynyan-3892582191.jpg)])
 
 <!--
 **MaryCas04/MaryCas04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
