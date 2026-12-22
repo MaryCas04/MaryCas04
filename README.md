@@ -1,4 +1,3 @@
-## HALLO EVERYNYAN
 ![HALLO EVERYNYAN]([(https://github.com/MaryCas04/MaryCas04/blob/main/hello_everynyan-3892582191.jpg)])
 
 <!--
